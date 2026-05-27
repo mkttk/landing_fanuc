@@ -1,0 +1,19 @@
+{
+  "name": "landing-fanuc",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Landing ALTTEK FANUC",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./css/styles.css --minify",
+    "dev:css": "tailwindcss -i ./src/input.css -o ./css/styles.css --watch",
+    "build": "npm run build:css",
+    "prepare": "npm run build:css"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}
